@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-burger-cream to-amber-50;
+  }
+}
+
+@layer utilities {
+  .print-page {
+    @media print {
+      page-break-after: avoid;
+      page-break-inside: avoid;
+    }
+  }
+}
